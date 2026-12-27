@@ -27,8 +27,8 @@
 
 拆分后的单分类规则集（`geo/`、`geo-lite/`、`asn/`）发布在独立分支：
 
-- mihomo（`.mrs`）：[meta 分支](https://github.com/MetaCubeX/meta-rules-dat/tree/meta)（`BundleMRS.7z` 为该分支全部 `.mrs` 文件的打包归档）
-- sing-box（`.srs`）：[sing 分支](https://github.com/MetaCubeX/meta-rules-dat/tree/sing)
+- mihomo（`.mrs`）：[meta 分支](https://github.com/HyperCN/meta-rules-dat/tree/meta)（`BundleMRS.7z` 为该分支全部 `.mrs` 文件的打包归档）
+- sing-box（`.srs`）：[sing 分支](https://github.com/HyperCN/meta-rules-dat/tree/sing)
 
 ## 数据内容说明
 
